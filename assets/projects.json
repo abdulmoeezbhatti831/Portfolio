@@ -1,30 +1,62 @@
 [
   {
-    "type": "n8n Automation Developer",
-    "title": "AI Chatbot, Lead Capture, Mailchimp & n8n Automation",
-    "description": "Built an end-to-end automation system using n8n, Tawk AI, WooCommerce, Mailchimp, WordPress, and Google Workspace. Optimized the AI chatbot for faster responses, implemented reliable lead capture with Mailchimp integration, automated inquiry acknowledgements and AI email drafting, and designed a scalable abandoned cart recovery workflow using n8n Data Tables instead of Wait nodes. Delivered a fast, reliable solution that streamlined customer support, lead management, and email automation.",
+    "slug": "ai-chatbot-lead-capture-n8n",
+    "image": null,
+    "imageAlt": "",
+    "type": "AI & n8n automation",
+    "title": "AI Chatbot, Lead Capture & Abandoned Cart Automation",
+    "summary": "Connected customer support, lead capture, email follow-ups, and cart recovery across one automated workflow.",
+    "overview": "An end-to-end customer communication and ecommerce automation system using Tawk AI, WooCommerce, Mailchimp, WordPress, Google Workspace, and n8n.",
+    "challenge": "Customer inquiries and ecommerce follow-ups needed to move between separate tools, while lead capture, acknowledgement emails, and abandoned-cart recovery required dependable coordination.",
+    "solution": "Optimized the chatbot for faster responses, connected lead capture with Mailchimp, automated inquiry acknowledgements and AI-assisted email drafts, and built cart recovery using n8n Data Tables instead of long-running Wait nodes.",
+    "outcome": "A more reliable customer support and follow-up process, with less repetitive handling across lead management and email automation.",
     "link": "https://www.upwork.com/freelancers/~016e9081f4be32f849?p=2100480503675142144",
-    "skills": ["AI Automation", "API Integration", "n8n", "Chatbot Development", "Lead Capture"]
+    "tools": ["n8n", "Tawk AI", "WooCommerce", "Mailchimp", "WordPress", "Google Workspace"],
+    "skills": ["AI Automation", "API Integration", "Chatbot Development", "Lead Capture"]
   },
   {
-    "type": "Zoho Automation & Deluge Scripting Developer",
+    "slug": "shopify-zoho-clinical-workflow",
+    "image": null,
+    "imageAlt": "",
+    "type": "Zoho CRM & Deluge",
     "title": "Shopify & Zoho Clinical Workflow Automation",
-    "description": "Built an end-to-end Shopify + Zoho system to automate OTC applications, prescription requests, clinical reviews, prescription signing, and product access. Integrated Shopify, Zoho CRM, Forms, Writer, and Sign with automated doctor workflows, PDF generation, notifications, form prefilling, and further-information processes. 90% of the automation and business logic was developed using Zoho Deluge scripting, including Shopify tag-based access using OTC and Open Prescription tags.",
+    "summary": "Automated application, review, prescription-signing, and product-access workflows across Shopify and Zoho.",
+    "overview": "A Shopify and Zoho system for handling OTC applications, prescription requests, clinical reviews, prescription signing, and product access.",
+    "challenge": "The process involved multiple forms, documents, clinical handoffs, notifications, and product-access decisions that needed to stay coordinated across Shopify and Zoho.",
+    "solution": "Integrated Shopify with Zoho CRM, Forms, Writer, and Sign. Built doctor workflows, PDF generation, notifications, prefilled forms, and further-information processes, with Shopify tag-based access logic.",
+    "outcome": "A connected clinical workflow, with around 90% of the automation and business logic implemented in Zoho Deluge.",
     "link": "https://www.upwork.com/freelancers/~016e9081f4be32f84?p=2093965981694865408",
-    "skills": ["Shopify Development", "DevOps Engineering", "Automated Workflow", "Zoho CRM", "Customer Development"]
+    "tools": ["Shopify", "Zoho CRM", "Zoho Forms", "Zoho Writer", "Zoho Sign", "Deluge"],
+    "skills": ["Workflow Automation", "Zoho CRM", "Deluge Scripting", "Integrations"]
   },
   {
-    "type": "CRM & Automation Developer | Brevo CRM, Zapier",
-    "title": "Brevo CRM Customer Journey & Multi-Platform Automation",
-    "description": "Built an end-to-end customer journey connecting Perspective.io, ThriveCart, and Brevo CRM using Zapier. Automated the flow from funnel entry and course purchase through buyer and non-buyer follow-ups. Integrated ThriveCart purchasing data with Brevo and configured automated follow-up sequences to engage customers based on their purchase status, creating a streamlined customer journey with minimal manual work.",
+    "slug": "brevo-customer-journey-zapier",
+    "image": null,
+    "imageAlt": "",
+    "type": "CRM & Zapier automation",
+    "title": "Brevo CRM Customer Journey Automation",
+    "summary": "Built purchase-aware follow-ups connecting a sales funnel, checkout, and Brevo CRM.",
+    "overview": "An automated customer journey connecting Perspective.io, ThriveCart, and Brevo CRM through Zapier.",
+    "challenge": "Funnel entry, purchase activity, and follow-up messaging lived across different platforms, making buyer and non-buyer journeys difficult to manage consistently.",
+    "solution": "Connected ThriveCart purchase data to Brevo and configured automated follow-up sequences based on whether a customer purchased.",
+    "outcome": "A clearer, more consistent customer journey with less manual tracking of purchase status and follow-ups.",
     "link": "https://www.upwork.com/freelancers/~016e9081f4be32f849?p=2101935669048365056",
-    "skills": ["CRM Automation", "Zapier", "Cadence Platform", "Project Workflows", "Customer Relationship Management"]
+    "tools": ["Perspective.io", "ThriveCart", "Brevo", "Zapier"],
+    "skills": ["CRM Automation", "Customer Journeys", "Purchase Follow-ups", "Integrations"]
   },
   {
-    "type": "Make.com Automation & Integration Developer",
-    "title": "Workiz Job Automation & Google Sheets Integration",
-    "description": "Built an automated Workiz-to-Google Sheets integration using Make.com to capture newly created jobs and send their data to Google Sheets according to the client’s requirements. Since Make.com did not provide an instant trigger for newly created Workiz jobs, implemented a custom webhook-based trigger using Workiz automation. This enabled real-time job data transmission to Make.com and automated record creation in Google Sheets whenever a new job was created.",
+    "slug": "workiz-google-sheets-make",
+    "image": null,
+    "imageAlt": "",
+    "type": "Make.com & integration",
+    "title": "Workiz Job Automation & Google Sheets",
+    "summary": "Sent new Workiz job data to Google Sheets in real time using a custom webhook trigger.",
+    "overview": "An automated Workiz-to-Google Sheets integration built with Make.com to record newly created jobs.",
+    "challenge": "Make.com did not provide an instant trigger for new Workiz jobs, so a standard scenario could not deliver the required real-time updates.",
+    "solution": "Used a Workiz automation to send job data to a custom webhook, then passed it through Make.com to create a Google Sheets record.",
+    "outcome": "New job details are transmitted to Google Sheets as jobs are created, without relying on a scheduled polling trigger.",
     "link": "https://www.upwork.com/freelancers/~016e9081f4be32f849?p=2101925666006618112",
-    "skills": ["Make.com", "Web API", "Data Integration", "API Integration", "Google Sheets Automation"]
+    "tools": ["Workiz", "Make.com", "Google Sheets", "Webhooks"],
+    "skills": ["Automation", "API Integration", "Data Integration", "Google Sheets"]
   }
 ]
