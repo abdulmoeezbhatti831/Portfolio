@@ -1,8 +1,8 @@
 [
   {
     "slug": "ai-chatbot-lead-capture-n8n",
-    "image": "assets/profile.png",
-    "imageAlt": "Screenshots",
+    "image": null,
+    "imageAlt": "",
     "type": "AI & n8n automation",
     "title": "AI Chatbot, Lead Capture & Abandoned Cart Automation",
     "summary": "Connected customer support, lead capture, email follow-ups, and cart recovery across one automated workflow.",
