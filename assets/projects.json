@@ -58,5 +58,20 @@
     "link": "https://www.upwork.com/freelancers/~016e9081f4be32f849?p=2101925666006618112",
     "tools": ["Workiz", "Make.com", "Google Sheets", "Webhooks"],
     "skills": ["Automation", "API Integration", "Data Integration", "Google Sheets"]
+  },
+  {
+    "slug": "shoipfy-to-bloomerang-by-zapier",
+    "image": null,
+    "imageAlt": "",
+    "type": "Shopify to Bloomerang Integration through Zapier",
+    "title": "Shopify to Bloomerang Integration & Zapier Automation Troubleshooting",
+    "summary": "Successfully resolved and optimized a Zapier automation connecting Shopify Paid Orders with Bloomerang. Fixed integration errors, corrected API authentication, and repaired incorrect code implementations within Zapier's Code step. Conducted manual and real-time testing to ensure seamless and reliable data synchronization according to the client's requirements.",
+    "overview": "The client was experiencing issues with an existing workflow designed to transfer paid order information from Shopify to Bloomerang through Zapier. My responsibility was to troubleshoot the automation, identify integration errors, configure both platforms correctly, and ensure that the workflow executed successfully whenever a new paid order was received.",
+    "challenge": "The existing automation was not functioning as expected due to several configuration and implementation issues, including:\n\n- Incorrect integration configuration between Shopify and Bloomerang.\n- An invalid or incorrectly configured API key.\n- Errors in the code implemented within Zapier's Code step.\n- Workflow execution issues affecting the successful transfer of paid order data.\n- The need to verify that the automation worked reliably in real-world scenarios.",
+    "solution": "I implemented a complete troubleshooting and integration solution:\n\n- Properly connected and configured Shopify and Bloomerang within Zapier.\n- Identified and corrected incorrect code implementations in the Zapier Code step.\n- Fixed and verified the API key configuration to establish proper authentication.\n- Reviewed and optimized the automation workflow to ensure accurate data handling.\n- Performed manual tests directly within Zapier.\n- Conducted additional tests outside Zapier to simulate real-time order scenarios.\n- Verified that the workflow executed successfully and met the client's requirements.",
+    "outcome": "- Successfully restored the Shopify-to-Bloomerang automation.\n- Resolved API authentication and code implementation errors.\n- Established a properly configured integration between both platforms.\n- Successfully completed manual and real-time scenario testing.\n- Confirmed that paid order workflows operated as expected according to the client's requirements.",
+    "link": "https://www.upwork.com/freelancers/~016e9081f4be32f849?p=2114294274699259904",
+    "tools": ["Zapier", "Shopify", "Bloomerang", "API Keys", "JavaScript"],
+    "skills": ["Zapier", "Shopify", "API Integration", "Automated Workflow", "Bloomerang"]
   }
 ]
