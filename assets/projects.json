@@ -1,8 +1,8 @@
 [
   {
     "slug": "ai-chatbot-lead-capture-n8n",
-    "image": null,
-    "imageAlt": "",
+    "image": "assets/ai-chatbot-lead-capture-n8n.png",
+    "imageAlt": "AI Chatbot, Lead Capture & Abandoned Cart Automation",
     "type": "AI & n8n automation",
     "title": "AI Chatbot, Lead Capture & Abandoned Cart Automation",
     "summary": "Connected customer support, lead capture, email follow-ups, and cart recovery across one automated workflow.",
@@ -16,8 +16,8 @@
   },
   {
     "slug": "shopify-zoho-clinical-workflow",
-    "image": null,
-    "imageAlt": "",
+    "image": "assets/shopify-zoho-clinical-workflow.png",
+    "imageAlt": "Shopify and Zoho Clinical Workflow Automation",
     "type": "Zoho CRM & Deluge",
     "title": "Shopify & Zoho Clinical Workflow Automation",
     "summary": "Automated application, review, prescription-signing, and product-access workflows across Shopify and Zoho.",
@@ -31,8 +31,8 @@
   },
   {
     "slug": "brevo-customer-journey-zapier",
-    "image": null,
-    "imageAlt": "",
+    "image": "assets/brevo-customer-journey-zapier.png",
+    "imageAlt": "Brevo CRM Customer Journey Automation",
     "type": "CRM & Zapier automation",
     "title": "Brevo CRM Customer Journey Automation",
     "summary": "Built purchase-aware follow-ups connecting a sales funnel, checkout, and Brevo CRM.",
@@ -46,8 +46,8 @@
   },
   {
     "slug": "workiz-google-sheets-make",
-    "image": null,
-    "imageAlt": "",
+    "image": "assets/workiz-google-sheets-make.png",
+    "imageAlt": "Workiz Job Automation & Google Sheets",
     "type": "Make.com & integration",
     "title": "Workiz Job Automation & Google Sheets",
     "summary": "Sent new Workiz job data to Google Sheets in real time using a custom webhook trigger.",
@@ -60,9 +60,9 @@
     "skills": ["Automation", "API Integration", "Data Integration", "Google Sheets"]
   },
   {
-    "slug": "shoipfy-to-bloomerang-by-zapier",
-    "image": null,
-    "imageAlt": "",
+    "slug": "shopify-to-bloomerang-by-zapier",
+    "image": "assets/shopify-to-bloomerang-by-zapier.png",
+    "imageAlt": "Shopify to Bloomerang Integration through Zapier",
     "type": "Shopify to Bloomerang Integration through Zapier",
     "title": "Shopify to Bloomerang Integration & Zapier Automation Troubleshooting",
     "summary": "Successfully resolved and optimized a Zapier automation connecting Shopify Paid Orders with Bloomerang. Fixed integration errors, corrected API authentication, and repaired incorrect code implementations within Zapier's Code step. Conducted manual and real-time testing to ensure seamless and reliable data synchronization according to the client's requirements.",
